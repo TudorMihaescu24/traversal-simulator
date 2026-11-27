@@ -2,6 +2,10 @@
 
 A Pygame visualizer for three grid pathfinding algorithms: breadth-first search, depth-first search and A*. You draw walls or generate a random maze, pick the start and finish, and watch each algorithm expand cells until it finds a path.
 
+![A* and BFS on the same kind of generated maze](docs/screenshots/astar-bfs.png)
+
+A* (left) and BFS (right) on a generated 25 × 25 maze. Dark green cells were visited, and blue cells are the final path.
+
 ## Features
 
 - Separate scenes for BFS, DFS and A*, chosen from the main menu.
